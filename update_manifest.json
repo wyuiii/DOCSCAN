@@ -6,16 +6,16 @@
   "facebook": "https://www.facebook.com/trinhcute2k6",
   "kofi": "https://ko-fi.com/wyuiii",
   "channel": "stable",
-  "appVersion": "1.0.3",
+  "appVersion": "1.0.4",
   "modelsVersion": "1.0.0",
   "runtimeVersion": "1.0.0",
-  "publishedAt": "2026-12-05T17:49:12Z",
-  "releaseNotes": "v1.0.3: Đồng nhất độ chính xác 100% giữa PC & Laptop (tự chọn GPU rời DXGI, tắt DirectML Metacommands lỗi FP16 trên iGPU, tự kiểm định chéo CPU FP32); nâng cấp quét 2560px + Optical Zoom-In 3360px cứu chữ nhỏ, hộp từ chuẩn CTC & bắt chuột nhạy ở mọi mức Zoom.",
+  "publishedAt": "2026-12-05T23:26:17Z",
+  "releaseNotes": "v1.0.4: Ghép đoạn riêng cho từng vùng chọn Ctrl (Ctrl+Shift+C), chế độ gọn OCR ảnh & Xuất PDF riêng cho file Word, Xuất PDF/Text Scan giữ chiều xoay gốc bỏ qua trang ngang/ngược, tối ưu gọn toàn bộ nút bấm (by wyuiii).",
   "minLauncherVersion": "1.0.0",
   "appPatch": {
-    "fileName": "DOCSCAN_AppPatch_v1.0.3.zip",
-    "url": "https://github.com/wyuiii/DOCSCAN/releases/download/v1.0.3/DOCSCAN_AppPatch_v1.0.3.zip",
-    "sha256": "41cca58f37c381a17a2cc96f113944c9ec20ffcbe516f7979653942ea79a4bd8",
-    "sizeBytes": 206811
+    "fileName": "DOCSCAN_AppPatch_v1.0.4.zip",
+    "url": "https://github.com/wyuiii/DOCSCAN/releases/download/v1.0.4/DOCSCAN_AppPatch_v1.0.4.zip",
+    "sha256": "41b1979ee3e8604553034f3021cfeef3f4be18d171d05464e48d16d5f5a3fee2",
+    "sizeBytes": 215530
   }
 }
