@@ -6,16 +6,16 @@
   "facebook": "https://www.facebook.com/trinhcute2k6",
   "kofi": "https://ko-fi.com/wyuiii",
   "channel": "stable",
-  "appVersion": "1.0.1",
+  "appVersion": "1.0.2",
   "modelsVersion": "1.0.0",
   "runtimeVersion": "1.0.0",
-  "publishedAt": "2026-12-05T15:36:24Z",
-  "releaseNotes": "v1.0.1: Tự động nhận diện file PDF Scan có nền màu/nền tối quanh chữ, đề xuất & tự động đẩy Exposure 95% (90–100%) trước khi OCR để tránh mất chữ.",
+  "publishedAt": "2026-12-05T16:17:59Z",
+  "releaseNotes": "v1.0.2: Làm mới nút Enhance 2 dòng (Custom Enhance & Auto Xoá Nền Màu); thuật toán khử nền màu 2 tầng thích ứng + cân bằng Exposure (50–70%) & hạ sâu Brightness âm giúp giữ trọn nét chữ mờ/chữ đảo màu.",
   "minLauncherVersion": "1.0.0",
   "appPatch": {
-    "fileName": "DOCSCAN_AppPatch_v1.0.1.zip",
-    "url": "https://github.com/wyuiii/DOCSCAN/releases/download/v1.0.1/DOCSCAN_AppPatch_v1.0.1.zip",
-    "sha256": "26b77d489fbdc919e3c1c88d4c0e826b0e48e595ffec6c95b15a3396206fac22",
-    "sizeBytes": 197991
+    "fileName": "DOCSCAN_AppPatch_v1.0.2.zip",
+    "url": "https://github.com/wyuiii/DOCSCAN/releases/download/v1.0.2/DOCSCAN_AppPatch_v1.0.2.zip",
+    "sha256": "e68087300654bce115ecd46ad10e532e787113f0e2e930a5ebf7f1560657b3d1",
+    "sizeBytes": 201843
   }
 }
