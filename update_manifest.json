@@ -1,0 +1,21 @@
+{
+  "appName": "DOCSCAN",
+  "author": "wyuiii",
+  "phone": "0346.384.974",
+  "github": "https://github.com/wyuiii",
+  "facebook": "https://www.facebook.com/trinhcute2k6",
+  "kofi": "https://ko-fi.com/wyuiii",
+  "channel": "stable",
+  "appVersion": "1.0.0",
+  "modelsVersion": "1.0.0",
+  "runtimeVersion": "1.0.0",
+  "publishedAt": "2026-12-05T13:24:23Z",
+  "releaseNotes": "Phiên bản nền tảng DOCSCAN v1.0.0 (4-Layer Smart Launcher + GitHub Delta Auto-Update)",
+  "minLauncherVersion": "1.0.0",
+  "appPatch": {
+    "fileName": "DOCSCAN_AppPatch_v1.0.0.zip",
+    "url": "https://github.com/wyuiii/DOCSCAN/releases/download/v1.0.0/DOCSCAN_AppPatch_v1.0.0.zip",
+    "sha256": "618382dea8335650a76017355fd511aaa6f491cfa6d94ec55c41d04a96b27c89",
+    "sizeBytes": 193728
+  }
+}
