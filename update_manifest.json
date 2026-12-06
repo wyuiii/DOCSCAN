@@ -9,13 +9,13 @@
   "appVersion": "1.1.0",
   "modelsVersion": "1.1.0",
   "runtimeVersion": "1.0.0",
-  "publishedAt": "2026-12-07T04:20:09Z",
-  "releaseNotes": "DOCSCAN v1.1.0 (Beta): Tìm từ khóa trực tiếp trong ảnh & kho tài liệu Offline kèm Savepoint vĩnh viễn.",
+  "publishedAt": "2026-12-07T05:19:39Z",
+  "releaseNotes": "DOCSCAN v1.1.0 (Beta): Tìm từ khóa trong ảnh & kho tài liệu Offline, xuất PDF đính lớp chữ & mở ngay.",
   "minLauncherVersion": "1.0.0",
   "appPatch": {
     "fileName": "DOCSCAN_AppPatch_v1.1.0.zip",
     "url": "https://github.com/wyuiii/DOCSCAN/releases/download/v1.1.0/DOCSCAN_AppPatch_v1.1.0.zip",
-    "sha256": "87c6b3e03c1cbf820295f81eff4d1fc5f3a8f2d7ef72392ef7f7d151f133e8d4",
-    "sizeBytes": 396940
+    "sha256": "a9875d2a0755bad874b1a2886576ad76626839f4f9b3b96471091cacb94ada03",
+    "sizeBytes": 402654
   }
 }
