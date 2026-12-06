@@ -5,17 +5,17 @@
   "github": "https://github.com/wyuiii",
   "facebook": "https://www.facebook.com/trinhcute2k6",
   "kofi": "https://ko-fi.com/wyuiii",
-  "channel": "stable",
-  "appVersion": "1.0.4",
-  "modelsVersion": "1.0.0",
+  "channel": "beta",
+  "appVersion": "1.1.0",
+  "modelsVersion": "1.1.0",
   "runtimeVersion": "1.0.0",
-  "publishedAt": "2026-12-05T23:26:17Z",
-  "releaseNotes": "v1.0.4: Ghép đoạn riêng cho từng vùng chọn Ctrl (Ctrl+Shift+C), chế độ gọn OCR ảnh & Xuất PDF riêng cho file Word, Xuất PDF/Text Scan giữ chiều xoay gốc bỏ qua trang ngang/ngược, tối ưu gọn toàn bộ nút bấm (by wyuiii).",
+  "publishedAt": "2026-12-07T04:20:09Z",
+  "releaseNotes": "DOCSCAN v1.1.0 (Beta): Tìm từ khóa trực tiếp trong ảnh & kho tài liệu Offline kèm Savepoint vĩnh viễn.",
   "minLauncherVersion": "1.0.0",
   "appPatch": {
-    "fileName": "DOCSCAN_AppPatch_v1.0.4.zip",
-    "url": "https://github.com/wyuiii/DOCSCAN/releases/download/v1.0.4/DOCSCAN_AppPatch_v1.0.4.zip",
-    "sha256": "41b1979ee3e8604553034f3021cfeef3f4be18d171d05464e48d16d5f5a3fee2",
-    "sizeBytes": 215530
+    "fileName": "DOCSCAN_AppPatch_v1.1.0.zip",
+    "url": "https://github.com/wyuiii/DOCSCAN/releases/download/v1.1.0/DOCSCAN_AppPatch_v1.1.0.zip",
+    "sha256": "87c6b3e03c1cbf820295f81eff4d1fc5f3a8f2d7ef72392ef7f7d151f133e8d4",
+    "sizeBytes": 396940
   }
 }
