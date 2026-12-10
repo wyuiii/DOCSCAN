@@ -3,19 +3,19 @@
   "author": "wyuiii",
   "phone": "0346.384.974",
   "github": "https://github.com/wyuiii",
-  "facebook": "https://www.facebook.com/trinhcute2k6",
+  "facebook": "https://www.facebook.com/wyuiii/",
   "kofi": "https://ko-fi.com/wyuiii",
   "channel": "beta",
   "appVersion": "1.1.0",
   "modelsVersion": "1.1.0",
   "runtimeVersion": "1.0.0",
-  "publishedAt": "2026-12-07T05:19:39Z",
-  "releaseNotes": "DOCSCAN v1.1.0 (Beta): Tìm từ khóa trong ảnh & kho tài liệu Offline, xuất PDF đính lớp chữ & mở ngay.",
+  "publishedAt": "2026-12-10T23:39:00Z",
+  "releaseNotes": "Nâng cấp DOCSCAN Brain Level 3 Ultra (~3.0 GB • Qwen3.5-4B Đa phương thức VLM & Suy luận Sâu, V3 Vault DRM & Adaptive Governor P1..P4)",
   "minLauncherVersion": "1.0.0",
   "appPatch": {
     "fileName": "DOCSCAN_AppPatch_v1.1.0.zip",
     "url": "https://github.com/wyuiii/DOCSCAN/releases/download/v1.1.0/DOCSCAN_AppPatch_v1.1.0.zip",
-    "sha256": "a9875d2a0755bad874b1a2886576ad76626839f4f9b3b96471091cacb94ada03",
-    "sizeBytes": 402654
+    "sha256": "f497f6facd88abde03dad1892cf1c9b4090d1555b73921184fe45b509c49c36c",
+    "sizeBytes": 1169831
   }
 }
